@@ -1,0 +1,116 @@
+MECHANICS
+
+[time] 
+
+time in [game_title] is divided into days. during the day, the player navigates the house and pursues their tasks and obligations; during the night, the doll dreams. each day has its own events and tasks for the player to contend with. a day ends when the doll goes to sleep or collapses from exhaustion. on the eleventh day, the game ends.
+
+[stamina] 
+
+the doll's [stamina], her limited pool of energy, is presented to the player as a numerical value in the upper right of the game window. damage to stamina is referred to as [fatigue], both here and ingame. at the start of each day, the doll's stamina is refilled to an internal cap called [health].
+
+    [common sources of fatigue] // numbers not final
+        [movement]
+            1 fatigue is incurred for each tile the player moves on level ground. 
+            2 fatigue is incurred for each tile the player moves up a staircase. 
+        [heavy objects] 
+            all movement while dragging a body or pushing furniture incurs +2 fatigue. 
+        [brewing tea] 
+            preparing tea costs 10 fatigue.
+        [sweeping] 
+            3 fatigue per tile swept.
+        [dusting]
+            tbd
+        [burial]
+            tbd
+
+[condition]
+
+as the doll's stamina wears away, her [condition] worsens at particular thresholds. if she exerts herself heavily, she will starting the next day with less stamina (via [health] damage); if she conserves her energy, she may recover somewhat, and start with a little more.
+
+    [condition] // stamina thresholds tbd
+        [fine] 
+            default movement speed.
+            health increases while sleeping.
+        [tired]
+            movement speed reduced slightly.
+            health is unaffected.
+            will occasionally stop and sway on her feet, momentarily darkening the screen. 
+        [exhausted] 
+            movement speed reduced further.
+            health decreases while sleeping; exerting yourself means less to work with the next day.
+            will occasionally stagger and [fall], damaging her [health] and dropping her [held] item.
+        [spent] // 0% stamina
+            movement very slow.
+            health decreases while sleeping; if you can make it to bed.
+            if [the doll] staggers, she [collapses].
+
+[collapsing] 
+
+when the doll's [stamina] is completely exhausted, she will [collapse] where she stands, dropping her held item on the nearest occupied tile. suffering a [collapsing] causes the day to end and damages the doll's health; at the start of the next day, she will wake where she fell.
+
+[inventory - pockets / hands] 
+
+items small enough to fit in the pocket of an apron or dress, such as keys, flowers, or scissors, are stored in the [inventory] up to a maximum of eight items. anything larger or more unwieldy occupies [the doll]'s [hands]; only one such item may be carried at a time. activies that occupy [the doll]'s hands include carrying a tea tray and dragging a dead body. [sleeping] will set down the current [held] item by the bed; suffering a [fall] or [collapsing] will drop it on the nearest unoccupied tile.
+
+[preparing tea] 
+
+each day, the player must prepare a medicinal tea for [the lady]. this tea is prepared by combining [dried tea] with one or more freshly-picked [ingredients]. dried tea is always available in the pantry; other ingredients must be sought out as needed. fresh ingredients will [wilt] overnight, rendering them unusable. the ingredients required for each day's tea are revealed by examining [the lady]'s symptoms. 
+
+alternatively, the player may drink medicinal tea themselves, receving a small benefit for each ingredient the tea contains. it is also possible to prepare non-medicinal tea using [dried tea] and no other ingredients; this has no mechanical benefit, but the doll personally enjoys it.
+
+    [ingredients]
+        [plant_0]
+            lady: eases pain. 
+            doll: restores a little stamina. 
+        [plant_1]
+            lady: treatment for fever.
+            doll: reduces the frequency of staggers (and thus the risk of [falling]/[collapsing] at low [condition]).
+        [plant_2]
+            lady: aids sleep.
+            doll: restores a little [health] the next time she sleeps (in addition to [condition]-related modifications).
+
+after a particular plant has been picked from, it will take two nights to recover. if it is picked from again before it has recovered, it will permanently die. 
+
+to administer tea to the lady, it must be carried upstairs to the master bedroom; carrying tea occupies the doll's [hands]. if the player suffers a [fall] while carrying tea, it will be spilt and the cup will smash, wasting it and creating a mess to be [swept] up later.
+
+[tools] 
+
+to perform certain tasks, the player must have the associated [tool] in their possession. some tools are small enough to fit into the [inventory], while others must be carried [in-hand] (the latter will be marked below with a *).
+
+    [implement]
+        [broom]* - found in the storage closet on the upper floor. when equipped, sweeps dirt, stray leaves, etc from the tile the player is standing on.
+        [duster and cloth] - found in the storage closet on the lower floor. may be used on surfaces such as countertops and mantelpieces to clean off dust.
+        [shovel]* - for burying corpses. found in the shed. may be used on any unoccupied tile outside the house to dig a grave. 
+
+// fatigue costs tbd 
+
+---------------------------------------------
+
+it's just notes from here on lol
+
+ROUTINE TASKS
+> prepare and administer the lady's medicine
+> attend to other demands she may have of you
+> work to put the house in order
+
+routes between player's room <-> kitchen <-> master bedroom need to be interesting - the routine tasks mean that these specific rooms will be visited each day (if player chooses to maintain routine)
+house-in-order tasks are oriented around non-servant ground floor areas
+
+10 days, ending resolves on day 11
+^ revise if struggling to fill out
+
+1 
+weather: rainy (discourages player from exploring grounds on day 1)
+letter received from the authority (may bring to lady or keep to self; establishes putting the house in order)
+player is introduced to routine tasks (preparation and delivery of medicinal tea) and lady's demands (requests a book from the library)
+introduction to long-term task (putting house in order)
+first dream (establish relationship with village girl)
+
+2 
+weather: overcast
+introduction to herb gathering
+village girl's first visit (encountered when crossing courtyard?)
+
+3 
+introduction to ritual obligations; secret route to ritual chamber hinted at but lady won't just tell you it
+
